@@ -1,6 +1,6 @@
 {
   "name": "pg-cr-layer",
-  "version": "2.0.35",
+  "version": "2.0.36",
   "description": "A postgres interface layer for common requests",
   "repository": "https://github.com/andrglo/pg-cr-layer.git",
   "author": {
@@ -23,7 +23,7 @@
     "chai": "^6.2.1",
     "eslint": "^10.4.0",
     "globals": "^17.0.0",
-    "mocha": "^11.7.5"
+    "mocha": "^12.0.3"
   },
   "scripts": {
     "test": "mocha --bail --exit --timeout 15000 test/index.js",
